@@ -1,0 +1,6 @@
+# dsh bundle layer: mount dsh-tool-allowlist. Dormant until its row carries
+# `config.rules` (override the `tool-allowlist` row in your profile patch; see
+# README).
+- insert:
+    - id: tool-allowlist
+      name: 'dsh-tool-allowlist'
