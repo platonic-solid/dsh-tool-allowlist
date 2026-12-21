@@ -1,6 +1,6 @@
 {
   "name": "dsh-tool-allowlist",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Restrict the inherited global DSH tool catalogue per model route. Keeps a tiny cached prompt prefix (few tools, low token cost) and drops oversized schemas on routes that need it.",
   "license": "MIT",
   "author": {
@@ -9,6 +9,9 @@
   },
   "type": "module",
   "main": "./index.js",
+  "scripts": {
+    "test": "node --test"
+  },
   "exports": {
     ".": "./index.js",
     "./package.json": "./package.json",

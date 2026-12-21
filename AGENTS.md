@@ -5,7 +5,7 @@ Machine-readable summary for AI agents.
 ## What this is
 
 - **Kind:** DeepSeek Harness (dsh) host plugin — Node ESM, no runtime deps.
-- **Package:** `dsh-tool-allowlist` v0.1.0 · MIT · engines `dsh >= 0.2.1-rc.5`
+- **Package:** `dsh-tool-allowlist` v0.1.1 · MIT · engines `dsh >= 0.2.1-rc.5`
 - **Does:** calls `tools.restrict({ allow, deny })` on an Agent's own scope when
   its current provider/model matches the first configured rule; lifts the mask
   when the route changes. Keeps the cached prompt prefix small and avoids
@@ -44,7 +44,8 @@ Semantics:
 
 - Reacts to: `agent/created`, `session/event` type `model/selection`, `tools/change`,
   `agent/disposed`.
-- `compile()` filters names against `ctx.tools.definitions()`; empty filter → null.
+- `compile()` filters names against the live tool registry: `ctx.tools.getAll()` on
+  DSH 0.3+, falling back to the pre-0.3 `ctx.tools.definitions()`; empty filter → null.
 - One mask per agent; disposed when route changes or agent disposed.
 - Errors from `agent.ctx.tools.restrict` are logged as
   `dsh-tool-allowlist: could not restrict tools for an agent: ...`.
@@ -60,6 +61,7 @@ dsh plugin --profile desktop add dsh-tool-allowlist
 
 ```
 index.js           plugin implementation
+test.mjs           regression tests for both registry API generations (`npm test`)
 cordis.patch.yml   bundle layer (insert row "tool-allowlist")
 README.md          rationale + config
 docs/diagram-allowlist.svg   before/after + flow diagram

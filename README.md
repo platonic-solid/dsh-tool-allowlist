@@ -50,6 +50,10 @@ Add a row override in your profile's `cordis.patch.yml` with `rules`, first matc
 
 ## Notes / limits
 
+- Compatibility: DSH 0.3 renamed the tool-catalogue API from
+  `ctx.tools.definitions()` to `ctx.tools.getAll()`. The plugin uses `getAll()` when
+  present and falls back to `definitions()` on older 0.2.x hosts. No config change is
+  needed.
 - This is a workaround for presets not hiding globally registered bundle tools. If DSH adds native
   per-preset tool scoping, prefer that.
 - Rule changes require reloading the profile / restarting the DSH host.

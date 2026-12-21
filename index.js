@@ -60,11 +60,21 @@ export function apply(ctx, config = {}) {
   const ruleFor = selection => rules.find(rule =>
     matches(rule.provider, selection.provider) && matches(rule.model, selection.model))
 
+  // DSH 0.3 renamed ToolRegistry.definitions() to getAll(). Keep supporting
+  // both the pre-0.3 and current APIs so the published plugin still works in
+  // older profiles.
+  const knownToolNames = () => {
+    const all = typeof ctx.tools.getAll === 'function'
+      ? ctx.tools.getAll()
+      : ctx.tools.definitions()
+    return new Set(all.map(definition => definition.name))
+  }
+
   // tools.restrict() rejects names that are not in the global registry. Filter
   // both lists against the current global names (registry may still be filling
   // when the first Agent is created).
   const compile = rule => {
-    const known = new Set(ctx.tools.definitions().map(definition => definition.name))
+    const known = knownToolNames()
     const filter = {}
     if (Array.isArray(rule.allow)) filter.allow = rule.allow.filter(name => known.has(name))
     if (Array.isArray(rule.deny)) {
