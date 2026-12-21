@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" font-family="Helvetica, Arial, sans-serif" role="img" aria-labelledby="at ad">
+  <title id="at">What dsh-tool-allowlist changes</title>
+  <desc id="ad">Without the plugin a seven-tool preset still advertises 378 global tools, about 803 KB of JSON and 230k tokens on every request. With a rule only the allowed global tools are visible to that model route.</desc>
+  <rect width="1200" height="640" fill="#f8f7fc"/>
+  <text x="40" y="46" font-size="25" font-weight="700" fill="#261f4f">The bouncer for the tool catalogue</text>
+  <text x="40" y="70" font-size="13.5" fill="#5d587a">DSH bundles register tools globally; a small preset only adds to them. This plugin hides the inherited globals that a given model route should not see.</text>
+
+  <!-- BEFORE -->
+  <rect x="40" y="104" width="548" height="304" rx="14" fill="#fff1ef" stroke="#eab9b1"/>
+  <text x="62" y="136" font-size="15" font-weight="700" fill="#8a2a22">WITHOUT — every global tool rides along</text>
+  <text x="62" y="158" font-size="12" fill="#7a4a44">a 7-tool preset, in a profile with MCP / REA / CAD bundles installed</text>
+  <!-- tool grid: 12 cols x 8 rows (96 squares) -->
+  <g fill="#e3a8a0">
+    <rect x="62" y="176" width="27" height="20" rx="4"/><rect x="93" y="176" width="27" height="20" rx="4"/><rect x="124" y="176" width="27" height="20" rx="4"/><rect x="155" y="176" width="27" height="20" rx="4"/><rect x="186" y="176" width="27" height="20" rx="4"/><rect x="217" y="176" width="27" height="20" rx="4"/><rect x="248" y="176" width="27" height="20" rx="4"/><rect x="279" y="176" width="27" height="20" rx="4"/><rect x="310" y="176" width="27" height="20" rx="4"/><rect x="341" y="176" width="27" height="20" rx="4"/><rect x="372" y="176" width="27" height="20" rx="4"/><rect x="403" y="176" width="27" height="20" rx="4"/><rect x="434" y="176" width="27" height="20" rx="4"/><rect x="465" y="176" width="27" height="20" rx="4"/><rect x="496" y="176" width="27" height="20" rx="4"/>
+    <rect x="62" y="202" width="27" height="20" rx="4"/><rect x="93" y="202" width="27" height="20" rx="4"/><rect x="124" y="202" width="27" height="20" rx="4"/><rect x="155" y="202" width="27" height="20" rx="4"/><rect x="186" y="202" width="27" height="20" rx="4"/><rect x="217" y="202" width="27" height="20" rx="4"/><rect x="248" y="202" width="27" height="20" rx="4"/><rect x="279" y="202" width="27" height="20" rx="4"/><rect x="310" y="202" width="27" height="20" rx="4"/><rect x="341" y="202" width="27" height="20" rx="4"/><rect x="372" y="202" width="27" height="20" rx="4"/><rect x="403" y="202" width="27" height="20" rx="4"/><rect x="434" y="202" width="27" height="20" rx="4"/><rect x="465" y="202" width="27" height="20" rx="4"/><rect x="496" y="202" width="27" height="20" rx="4"/>
+    <rect x="62" y="228" width="27" height="20" rx="4"/><rect x="93" y="228" width="27" height="20" rx="4"/><rect x="124" y="228" width="27" height="20" rx="4"/><rect x="155" y="228" width="27" height="20" rx="4"/><rect x="186" y="228" width="27" height="20" rx="4"/><rect x="217" y="228" width="27" height="20" rx="4"/><rect x="248" y="228" width="27" height="20" rx="4"/><rect x="279" y="228" width="27" height="20" rx="4"/><rect x="310" y="228" width="27" height="20" rx="4"/><rect x="341" y="228" width="27" height="20" rx="4"/><rect x="372" y="228" width="27" height="20" rx="4"/><rect x="403" y="228" width="27" height="20" rx="4"/><rect x="434" y="228" width="27" height="20" rx="4"/><rect x="465" y="228" width="27" height="20" rx="4"/><rect x="496" y="228" width="27" height="20" rx="4"/>
+    <rect x="62" y="254" width="27" height="20" rx="4"/><rect x="93" y="254" width="27" height="20" rx="4"/><rect x="124" y="254" width="27" height="20" rx="4"/><rect x="155" y="254" width="27" height="20" rx="4"/><rect x="186" y="254" width="27" height="20" rx="4"/><rect x="217" y="254" width="27" height="20" rx="4"/><rect x="248" y="254" width="27" height="20" rx="4"/><rect x="279" y="254" width="27" height="20" rx="4"/><rect x="310" y="254" width="27" height="20" rx="4"/><rect x="341" y="254" width="27" height="20" rx="4"/><rect x="372" y="254" width="27" height="20" rx="4"/><rect x="403" y="254" width="27" height="20" rx="4"/><rect x="434" y="254" width="27" height="20" rx="4"/><rect x="465" y="254" width="27" height="20" rx="4"/><rect x="496" y="254" width="27" height="20" rx="4"/>
+    <rect x="62" y="280" width="27" height="20" rx="4"/><rect x="93" y="280" width="27" height="20" rx="4"/><rect x="124" y="280" width="27" height="20" rx="4"/><rect x="155" y="280" width="27" height="20" rx="4"/><rect x="186" y="280" width="27" height="20" rx="4"/><rect x="217" y="280" width="27" height="20" rx="4"/><rect x="248" y="280" width="27" height="20" rx="4"/><rect x="279" y="280" width="27" height="20" rx="4"/><rect x="310" y="280" width="27" height="20" rx="4"/><rect x="341" y="280" width="27" height="20" rx="4"/><rect x="372" y="280" width="27" height="20" rx="4"/><rect x="403" y="280" width="27" height="20" rx="4"/><rect x="434" y="280" width="27" height="20" rx="4"/><rect x="465" y="280" width="27" height="20" rx="4"/><rect x="496" y="280" width="27" height="20" rx="4"/>
+    <rect x="62" y="306" width="27" height="20" rx="4"/><rect x="93" y="306" width="27" height="20" rx="4"/><rect x="124" y="306" width="27" height="20" rx="4"/><rect x="155" y="306" width="27" height="20" rx="4"/><rect x="186" y="306" width="27" height="20" rx="4"/><rect x="217" y="306" width="27" height="20" rx="4"/><rect x="248" y="306" width="27" height="20" rx="4"/><rect x="279" y="306" width="27" height="20" rx="4"/><rect x="310" y="306" width="27" height="20" rx="4"/><rect x="341" y="306" width="27" height="20" rx="4"/><rect x="372" y="306" width="27" height="20" rx="4"/><rect x="403" y="306" width="27" height="20" rx="4"/><rect x="434" y="306" width="27" height="20" rx="4"/><rect x="465" y="306" width="27" height="20" rx="4"/><rect x="496" y="306" width="27" height="20" rx="4"/>
+    <rect x="62" y="332" width="27" height="20" rx="4"/><rect x="93" y="332" width="27" height="20" rx="4"/><rect x="124" y="332" width="27" height="20" rx="4"/><rect x="155" y="332" width="27" height="20" rx="4"/><rect x="186" y="332" width="27" height="20" rx="4"/><rect x="217" y="332" width="27" height="20" rx="4"/><rect x="248" y="332" width="27" height="20" rx="4"/><rect x="279" y="332" width="27" height="20" rx="4"/><rect x="310" y="332" width="27" height="20" rx="4"/><rect x="341" y="332" width="27" height="20" rx="4"/><rect x="372" y="332" width="27" height="20" rx="4"/><rect x="403" y="332" width="27" height="20" rx="4"/><rect x="434" y="332" width="27" height="20" rx="4"/><rect x="465" y="332" width="27" height="20" rx="4"/><rect x="496" y="332" width="27" height="20" rx="4"/>
+  </g>
+  <text x="62" y="372" font-size="12.5" fill="#8a2a22" font-weight="600">378 tools · ~803 KB JSON schema · ~230,000 tokens — on every request</text>
+  <text x="62" y="392" font-size="12" fill="#7a4a44">Paid on every cached-input token; one oversized schema can make a provider return 400.</text>
+
+  <!-- AFTER -->
+  <rect x="612" y="104" width="548" height="304" rx="14" fill="#f0faf3" stroke="#a8d3b6"/>
+  <text x="634" y="136" font-size="15" font-weight="700" fill="#1f4a2c">WITH a rule for this route — only the allowed tools</text>
+  <text x="634" y="158" font-size="12" fill="#3f5c48">example rule: provider moonshotai · model * · allow list below</text>
+  <g font-size="13" fill="#173d24" font-family="Menlo, monospace">
+    <rect x="634" y="176" width="76" height="30" rx="8" fill="#fff" stroke="#86bf9b"/><text x="654" y="196">bash</text>
+    <rect x="718" y="176" width="76" height="30" rx="8" fill="#fff" stroke="#86bf9b"/><text x="738" y="196">read</text>
+    <rect x="802" y="176" width="76" height="30" rx="8" fill="#fff" stroke="#86bf9b"/><text x="816" y="196">write</text>
+    <rect x="886" y="176" width="62" height="30" rx="8" fill="#fff" stroke="#86bf9b"/><text x="900" y="196">edit</text>
+    <rect x="956" y="176" width="74" height="30" rx="8" fill="#fff" stroke="#86bf9b"/><text x="970" y="196">glob</text>
+    <rect x="634" y="214" width="66" height="30" rx="8" fill="#fff" stroke="#86bf9b"/><text x="648" y="234">grep</text>
+    <rect x="708" y="214" width="122" height="30" rx="8" fill="#fff" stroke="#86bf9b"/><text x="722" y="234">todo_write</text>
+  </g>
+  <text x="634" y="276" font-size="12.5" fill="#1f4a2c" font-weight="600">7 tools · small cached prefix · no giant schema to trip a 400</text>
+  <text x="634" y="300" font-size="12" fill="#3f5c48">Scoped (preset-owned) tools stay visible — only the inherited global catalogue is masked.</text>
+  <text x="634" y="322" font-size="12" fill="#3f5c48">`deny` removes named globals; `allow` keeps only the named ones; unknown names are ignored.</text>
+  <rect x="634" y="342" width="504" height="52" rx="9" fill="#e2f1e7"/>
+  <text x="650" y="364" font-size="12" fill="#1f4a2c">The preset's own scoped tools (the 7 the author wrote) were never the problem —</text>
+  <text x="650" y="382" font-size="12" fill="#1f4a2c">DSH simply does not hide the globals a preset does not mention.</text>
+
+  <!-- flow strip -->
+  <rect x="40" y="430" width="1120" height="176" rx="14" fill="#261f4f"/>
+  <text x="64" y="462" font-size="14" font-weight="700" fill="#fff">How the mask follows the route</text>
+  <g font-size="12" fill="#e4e0f7">
+    <rect x="64" y="478" width="208" height="64" rx="10" fill="#3a316f"/>
+    <text x="80" y="502" font-weight="700">events</text>
+    <text x="80" y="520" font-size="11.5">agent/created · model/selection</text>
+    <text x="80" y="534" font-size="11.5">· tools/change</text>
+
+    <rect x="304" y="478" width="226" height="64" rx="10" fill="#3a316f"/>
+    <text x="320" y="502" font-weight="700">first matching rule</text>
+    <text x="320" y="520" font-size="11.5">rule.provider / rule.model — exact or</text>
+    <text x="320" y="534" font-size="11.5">`prefix*`; omitted = any</text>
+
+    <rect x="562" y="478" width="270" height="64" rx="10" fill="#3a316f"/>
+    <text x="578" y="502" font-weight="700">compile against the global registry</text>
+    <text x="578" y="520" font-size="11.5">keep only known tool names; empty filter</text>
+    <text x="578" y="534" font-size="11.5">= no-op</text>
+
+    <rect x="864" y="478" width="272" height="64" rx="10" fill="#3a316f"/>
+    <text x="880" y="502" font-weight="700">agent.ctx.tools.restrict(filter)</text>
+    <text x="880" y="520" font-size="11.5">mask applies to that agent only; lifted</text>
+    <text x="880" y="534" font-size="11.5">when the route switches away</text>
+  </g>
+  <g stroke="#9d94d6" stroke-width="2" fill="none" marker-end="url(#aa)">
+    <path d="M272 510 H298"/><path d="M530 510 H556"/><path d="M832 510 H858"/>
+  </g>
+  <text x="64" y="580" font-size="12" fill="#b9b0e8">Disposal is automatic: when an agent is disposed or a route stops matching, the mask is lifted and the old filter disposed. Rule changes need a profile reload / DSH restart.</text>
+  <defs>
+    <marker id="aa" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#9d94d6"/>
+    </marker>
+  </defs>
+</svg>

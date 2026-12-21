@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="Tool allowlist">
+  <rect width="128" height="128" rx="28" fill="#1e1b2e"/>
+  <g fill="#c4b5fd">
+    <rect x="24" y="22" width="14" height="14" rx="3"/>
+    <rect x="44" y="22" width="14" height="14" rx="3"/>
+    <rect x="64" y="22" width="14" height="14" rx="3"/>
+    <rect x="84" y="22" width="14" height="14" rx="3"/>
+  </g>
+  <path d="M26 46h76L74 78v22l-20 8V78z" fill="#a78bfa"/>
+  <path d="M26 46h76L74 78l-28-8z" fill="#c4b5fd"/>
+  <circle cx="64" cy="104" r="6" fill="#34d399"/>
+  <path d="M56 104l6 5 10-11" fill="none" stroke="#0c1a14" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

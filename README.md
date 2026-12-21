@@ -1,5 +1,7 @@
 # dsh-tool-allowlist
 
+> **New here?** Read the [plain-English explainer](EXPLAINER.md) — the big picture, diagrams and screenshots — or the [agent notes](AGENTS.md).
+
 A host plugin for DeepSeek Harness that restricts which global tools each model route can see.
 It keeps the cached prompt prefix small (fewer tool schemas = fewer tokens on every request) and
 avoids provider-side schema-size rejections on routes that need it.
